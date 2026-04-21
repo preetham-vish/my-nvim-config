@@ -1,0 +1,18 @@
+-- treesitter is an optional dependancy for autopairs plugin. This is an enhancement for autopairs  
+--return {
+--  {
+--    "nvim-treesitter/nvim-treesitter",
+--    build = ":TSUpdate",
+--    lazy = false, 
+--    config = function()
+--      require("nvim-treesitter.configs").setup {
+--        highlight = { enable = true },
+--        ensure_installed = { "c", "cpp", "python", "lua", "bash" },
+--      }
+--    end
+--  },
+
+--  -- Themes
+--  { "catppuccin/nvim", name = "catppuccin" },
+--  { "folke/tokyonight.nvim" },
+--}
