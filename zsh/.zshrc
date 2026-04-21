@@ -9,12 +9,14 @@ alias et='eza -T'
 alias armsim='mono /opt/armsim/ARMSim.exe'
 alias rars='java -jar /opt/rars1_6.jar'
 alias ard-ide='/opt/.arduino-ide_2.3.8_Linux_64bit.AppImage'
+
 alias vm-list='virsh --connect qemu:///system list --all'
 alias vm-start='virsh --connect qemu:///system start ubuntu-vm'
 alias vm-gui='virt-viewer --connect qemu:///system --wait ubuntu-vm &'
 alias vm-shutdown='virsh --connect qemu:///system shutdown ubuntu-vm'
 alias vm-fshutdown='virsh --connect qemu:///system destroy ubuntu-vm'
 
+alias df='dolphin $PWD'
 #  ------ZSH SPECIFIC CONFIGS------
 
 # for autocompletion
