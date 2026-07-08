@@ -4,6 +4,7 @@
 
 export PATH="$HOME/.cargo/bin:$PATH"
 
+
 #   ------ALIASES------
 alias et='eza -T'
 alias armsim='mono /opt/armsim/ARMSim.exe'
@@ -16,7 +17,13 @@ alias vm-gui='virt-viewer --connect qemu:///system --wait ubuntu-vm &'
 alias vm-shutdown='virsh --connect qemu:///system shutdown ubuntu-vm'
 alias vm-fshutdown='virsh --connect qemu:///system destroy ubuntu-vm'
 
-alias df='dolphin $PWD'
+alias dl='dolphin $PWD'
+
+alias plasma-restart='systemctl --user restart plasma-plasmashell'
+alias opentodo='/opt/OpenTodoList-3.51.1-x86_64.AppImage'
+
+alias 5g="cd $HOME/projects/5g_networking/5g-isac-resuce-sim/" 
+
 #  ------ZSH SPECIFIC CONFIGS------
 
 # for autocompletion
@@ -91,3 +98,5 @@ vm-ssh() {
 
     ssh "${USERNAME}@${IP}"
 }
+
+. "$HOME/.local/bin/env"

@@ -17,7 +17,6 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 
-
 -- I have added this block to decrease the tab space 	~ pre on 30-01-26
 
 vim.opt.tabstop = 4
